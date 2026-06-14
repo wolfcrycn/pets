@@ -1,0 +1,8 @@
+{
+  "name": "Heart & Whiskers",
+  "description": "An online platform for adopting stray cats playfully and responsively, fostering empathy and care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

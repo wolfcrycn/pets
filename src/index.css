@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fff8f6;
+  --color-on-background: #231a17;
+  
+  --color-surface: #fff8f6;
+  --color-surface-dim: #e8d6d1;
+  --color-surface-container: #fceae5;
+  --color-surface-container-low: #fff1ed;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #f6e4df;
+  --color-surface-container-highest: #f1dfda;
+  --color-surface-variant: #f1dfda;
+  
+  --color-on-surface: #231a17;
+  --color-on-surface-variant: #55433d;
+  
+  --color-primary: #974324;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #b65a3a;
+  --color-on-primary-container: #fffbff;
+  --color-primary-fixed: #ffdbd0;
+  
+  --color-secondary: #8e4e14;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffab69;
+  --color-on-secondary-container: #783d01;
+  
+  --color-tertiary: #735802;
+  --color-on-tertiary: #ffffff;
+  
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  
+  --color-outline: #88726b;
+
+  --font-sans: 'Noto Sans SC', 'Quicksand', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Quicksand', 'Noto Sans SC', ui-sans-serif, system-ui, sans-serif;
+
+  --radius-xl: 3rem;
+  --radius-lg: 2rem;
+  --radius-md: 1.5rem;
+  --radius-sm: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .shadow-ambient {
+    box-shadow: 0 10px 30px -15px rgba(151, 67, 36, 0.08);
+  }
+  .shadow-ambient-hover {
+    box-shadow: 0 15px 40px -10px rgba(151, 67, 36, 0.12);
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .glass-card {
+    background: linear-gradient(135deg, rgba(255, 248, 246, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+}
